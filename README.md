@@ -1,32 +1,32 @@
-# Abdul Taufeeq
+<h1><img src="assets/profile-hero.png" alt="Abdul Taufeeq" width="100%"></h1>
 
-I build self-hosted and offline software: a chat server you can run yourself, a bookmark library that searches the pages you've saved, and desktop tools for files you already have.
+I build things I want to run myself: a bookmark library that remembers what I read, a chat server for a small group, and desktop tools for images and PDFs.
 
 [Portfolio](https://trippusultan.github.io/) · [Repositories](https://github.com/trippusultan?tab=repositories) · [Upstream pull requests](https://github.com/search?q=is%3Apr+is%3Apublic+author%3Atrippusultan+-user%3Atrippusultan&type=pullrequests)
 
-## Selected projects
+## Selected work
 
-| Project | What it does |
-| :--- | :--- |
-| **[Kith](https://github.com/trippusultan/kith)** | Group chat with channels, threads, and voice. One Node.js process, one SQLite file, zero npm dependencies. |
-| **[Rytemarks](https://github.com/trippusultan/rytemarks)** | Save a page with a bookmarklet, then search its text alongside your tags and notes. |
-| **[Aura](https://github.com/trippusultan/aura)** | Crop, resize, and adjust images offline. Built with Tauri, TypeScript, and Canvas 2D. |
-| **[denPDF](https://github.com/trippusultan/denpdf)** | Split, merge, redact, or OCR PDFs locally. Every edit produces a new file and leaves the original intact. |
+### [Rytemarks](https://github.com/trippusultan/rytemarks)
 
-### Inside Rytemarks
+**Find an article by a sentence you remember.** Rytemarks saves the page text alongside your tags and notes, then indexes it all in one SQLite file.
 
 [![Rytemarks in dark mode, with a tag sidebar and a grid of saved pages](https://raw.githubusercontent.com/trippusultan/rytemarks/c5c4366c9cf6239920f8eb8c6e30ad0cf980cb14/docs/screenshots/home-dark.png)](https://github.com/trippusultan/rytemarks)
 
-Saved pages live in one SQLite file. FTS5 indexes the extracted page text, so you can find an article again by a sentence you remember. Browser bookmark exports can be imported, with folders carried over as tags.
+### [Aura](https://github.com/trippusultan/aura)
 
-<details>
-<summary>See Aura’s editing workspace</summary>
+**An offline editor for quick photo edits.** Crop, resize, and adjust an image, then step back through the edit history as needed.
 
-![Aura with the image canvas in the center, transform controls on the right, and edit history below](https://raw.githubusercontent.com/trippusultan/aura/528e6469e908291a7126ffa4f033fdeed433cee3/docs/screenshot.png)
+[![Aura with the image canvas in the center, transform controls on the right, and edit history below](https://raw.githubusercontent.com/trippusultan/aura/528e6469e908291a7126ffa4f033fdeed433cee3/docs/screenshot.png)](https://github.com/trippusultan/aura)
 
-Aura keeps an edit history you can replay from the original image. The preview uses screen resolution for responsiveness, and the applied edit uses full resolution. [Windows release](https://github.com/trippusultan/aura/releases/latest)
+[Windows download](https://github.com/trippusultan/aura/releases/latest)
 
-</details>
+### [Kith](https://github.com/trippusultan/kith)
+
+A group chat you can host for friends, with channels, threads, and voice. It runs in one Node.js process with one SQLite file and zero npm dependencies.
+
+### [denPDF](https://github.com/trippusultan/denpdf)
+
+Split, merge, redact, and run OCR on PDFs locally. Edits produce a new file and leave the original intact.
 
 ## Open source
 
