@@ -20,11 +20,19 @@ I build self-hosted apps and offline tools. A lot of my work starts with a simpl
       <a href="https://github.com/trippusultan/aura/releases/latest">Windows download ↗</a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/trippusultan/kith"><img src="assets/kith-screenshot.png" alt="Kith showing the channels, conversation, and member list in a demo space" width="100%"></a>
+      <h3><a href="https://github.com/trippusultan/kith">Kith</a></h3>
+      <p>Group chat for friends. Channels, threads, and voice in one Node.js process with one SQLite file.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/trippusultan/denpdf"><img src="https://raw.githubusercontent.com/trippusultan/denpdf/39a31538bdf4402e0df25a31e04a85a84e086aed/screenshots/library-live.png" alt="denPDF’s file library with controls to combine PDFs or add a file" width="100%"></a>
+      <h3><a href="https://github.com/trippusultan/denpdf">denPDF</a></h3>
+      <p>Split, merge, redact, and OCR PDFs locally. The app writes a new file for every edit.</p>
+    </td>
+  </tr>
 </table>
-
-**[Kith ↗](https://github.com/trippusultan/kith)** &nbsp; Group chat for friends. Channels, threads, and voice in one Node.js process with one SQLite file.
-
-**[denPDF ↗](https://github.com/trippusultan/denpdf)** &nbsp; Split, merge, redact, and OCR PDFs locally. The app writes a new file for every edit.
 
 ---
 
