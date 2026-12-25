@@ -1,4 +1,4 @@
-[![Abdul Taufeeq, @trippusultan. Pixel skyline at sunset.](assets/dusk.svg)](https://trippusultan.github.io/)
+[![Abdul Taufeeq, @trippusultan. Pixel skyline at sunset.](assets/animated-dusk.svg)](https://trippusultan.github.io/)
 
 I build software you can run on one machine, from a chat server for friends to a photo editor that works offline.
 
